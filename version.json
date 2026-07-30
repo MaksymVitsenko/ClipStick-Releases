@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
-  "notes": "Updates now come from a dedicated release channel.",
+  "version": "1.4",
+  "notes": "Click a copy to paste it straight back into the field you were typing in. Panels close when you click away or press Esc, clipboard history opens next to the pointer, and the save icon is clearer.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
