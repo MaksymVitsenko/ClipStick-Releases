@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
-  "notes": "Click a copy to paste it straight back into the field you were typing in. Panels close when you click away or press Esc, clipboard history opens next to the pointer, and the save icon is clearer.",
+  "version": "1.5",
+  "notes": "Shortcuts keep working after your Mac sleeps or the screen stays locked — they used to go quiet until you restarted the app. Panels also follow along when you plug in or unplug a display.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
