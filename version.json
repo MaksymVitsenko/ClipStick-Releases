@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
-  "notes": "Shortcuts keep working after your Mac sleeps or the screen stays locked — they used to go quiet until you restarted the app. Panels also follow along when you plug in or unplug a display.",
+  "version": "1.6",
+  "notes": "Search your clipboard history, filter by content type, keep up to 200 entries, enjoy a faster onboarding demo, and follow clearer manual Accessibility setup.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
