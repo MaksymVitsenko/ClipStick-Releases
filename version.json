@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
-  "notes": "Optional offline smart search and OCR in Ukrainian, Russian and English; filename fragments and typo matching; Clipboard-to-Shelf drag and drop; steady card titles with hover actions; animated thought-cloud search field.",
+  "version": "1.8.1",
+  "notes": "A new Tip button in Settings → About opens the creator’s Ko-fi support page beside the update controls.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
