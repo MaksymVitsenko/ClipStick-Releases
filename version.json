@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
-  "notes": "Meet the animated ClipStick mascot and refreshed 3D interface, with System/Light/Dark themes, larger clipboard views, photo and video filtering, improved Space previews, shelf edge switching, and drag recovery fixes.",
+  "version": "1.8",
+  "notes": "Optional offline smart search and OCR in Ukrainian, Russian and English; filename fragments and typo matching; Clipboard-to-Shelf drag and drop; steady card titles with hover actions; animated thought-cloud search field.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
