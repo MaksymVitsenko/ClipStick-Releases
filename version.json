@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
-  "notes": "A new Tip button in Settings → About opens the creator’s Ko-fi support page beside the update controls.",
+  "version": "1.9.0",
+  "notes": "White and graphite redesign, cursor-following mascot, smoother controls, fixed-size Settings and centered About. Faster clipboard search and bounded indexing for huge copies. Improved manual Accessibility setup.",
   "url": "https://github.com/MaksymVitsenko/ClipStick-Releases/releases/latest/download/ClipStick.zip"
 }
